@@ -138,6 +138,23 @@
     .blog-main{
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .emergency-inner{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-brand,
+    .footer-news{
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .fcol,
+    .fcol-hours,
+    .fcol-contact{
+        flex: 1 1 40%;
+    }
 }
 
 /* ================= TOPBAR STACKS ================= */
@@ -245,6 +262,29 @@
     .news-form button{
         width: 100%;
     }
+
+    .contact h1{
+        font-size: 28px;
+    }
+
+    .emergency-inner{
+        align-items: center;
+    }
+
+    .emergency-left{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .emergency-btns{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .emergency-call,
+    .emergency-mail{
+        width: 100%;
+    }
 }
 
 /* ================= SMALL SCREEN ================= */
@@ -313,6 +353,20 @@
 
     .stat p{
         font-size: 0.75rem;
+    }
+
+    .footer-news{
+        padding: 20px;
+    }
+
+    .news-btn{
+        width: 100%;
+    }
+
+    .fcol,
+    .fcol-hours,
+    .fcol-contact{
+        flex: 1 1 100%;
     }
 
 }

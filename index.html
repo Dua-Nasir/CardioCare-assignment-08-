@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>CardioCare - Expert Heart CardioCare</title>
 
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./media.css">
+
     <!-- ///////////////// 
         Font Awesome CDN  
     /////////////////// -->
@@ -47,17 +47,17 @@
     <input type="checkbox" id="menu-toggle">
 
     <nav>
-      <a href="home">Home</a>
-      <a href="">About</a>
-      <a href="">Services</a>
-      <a href="">Departments</a>
-      <a href="appointment">Appointments</a>
-      <a href="">Blog</a>
-      <a href="">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#test">About</a>
+      <a href="#service">Services</a>
+      <a href="#departments">Departments</a>
+      <a href="#appointment">Appointments</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
     </nav>
 
     <div class="icons">
-      <button class="login"><i class="fa-regular fa-calendar"></i> Book Appointment</button>
+      <a href="#appointment" class="login"><i class="fa-regular fa-calendar"></i> Book Appointment</a>
     </div>
 
     <label for="menu-toggle" class="menus"><i class="fa-solid fa-bars"></i></label>
@@ -134,10 +134,10 @@
                 </p>
             </div>
 
-            <button class="red-btn">
+            <a href="#appointment" class="red-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2a9 9 0 0 1 9 9"/><path d="M13 6a5 5 0 0 1 5 5"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
                 Call Emergency Support
-            </button>
+            </a>
 
         </div>
     </div>
@@ -147,7 +147,7 @@
 
 <!-- //////////////////////////////// CONTACT FOAM STARTS /////////////////-->
 
-<section >
+<section id="appointment">
     <div class="foam">
         <div class="foam-text">
             <p class="book"><i class="fa-regular fa-calendar-check"></i> BOOK NOW</p>
@@ -207,7 +207,7 @@
 
 <!-- //////////////////////////////// CONTACT FOAM STARTS /////////////////-->
 
-<section>
+<section id="service">
     <div class="features">
 
         <p class="service"><i class="fa-solid fa-heart-pulse"></i> OUR SERVICE</p>
@@ -219,42 +219,42 @@
                 <i class="fa-solid fa-wave-square"></i>
                 <h3>Heart Health Consultation</h3>
                 <p>Comprehensive cardiac assessments, risk evaluations, and personalized preventive care plans to keep your heart healthy.</p>
-                <a href="#"> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                <a href="#appointment"> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
 
             <div class="feature-box   wave2">
                 <i  class="fa-solid fa-wave-square"></i>
                 <h3>ECG & Diagnostics</h3>
                 <p>Advanced electrocardiography, echocardiography, stress testing, and Holter monitoring for accurate heart condition assessment.</p>
-                <a href=""> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                <a href="#appointment"> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
 
             <div class="feature-box  wave3">
                 <i class="fa-solid fa-stethoscope"></i>
                 <h3>Hypertension Management</h3>
                 <p>Personalized blood pressure control programs combining medication management, lifestyle coaching, and continuous monitoring.</p>
-                <a href=""> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                <a href="#appointment"> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
 
             <div class="feature-box  wave4">
                 <i class="fa-solid fa-shield"></i>
                 <h3>Cardiac Rehabilitation</h3>
                 <p>Structured recovery programs for heart attack survivors and surgery patients to restore strength and improve quality of life.</p>
-                <a href=""> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                <a href="#appointment"> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
 
             <div class="feature-box  wave5">
                 <i class="fa-regular fa-heart"></i>
                 <h3>Preventive Cardiology</h3>
                 <p>Proactive cardiovascular risk reduction through lifestyle modification, nutritional guidance, and targeted preventive therapies.</p>
-                <a href=""> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                <a href="#appointment"> Learn more <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
 
             <div class="feature-box  wave">
                 <i class="fa-solid fa-land-mine-on"></i>
                 <h3>Emergency Cardiac Support</h3>
                 <p>24/7 rapid response care for acute heart conditions including chest pain, arrhythmias, and cardiac emergencies requiring immediate attention.</p>
-                <a href="#"> Call Now <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
+                <a href="#appointment"> Call Now <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span></a>
             </div>
         </div>
 
@@ -372,7 +372,7 @@
 
 <!-- //////////////////////////////// DEPARTMENTS STARTS ////////////////////////////-->
 
-<section>
+<section id="departments">
     <div class="departments">
         <p class="dept-tag"><i class="fa-solid fa-table-cells-large"></i>Departments</p>
         <h1>Specialized Medical Departments</h1>
@@ -430,7 +430,7 @@
 
 <!-- //////////////////////////////// TESTIMONIALS STARTS ////////////////////////////-->
  
-<section>
+<section id="test">
     <div class="testimonials">
         <p class="testi-tag"><i class="fa-regular fa-message"></i>Testimonials</p>
         <h1>What Our Patients Say</h1>
@@ -488,7 +488,7 @@
 
 <!-- //////////////////////////////// BLOG STARTS ////////////////////////////-->
  
-<section>
+<section id="blog">
     <div class="blog">
         <p class="blog-tag"><i class="fa-solid fa-rss"></i>Health Blog</p>
         <h1>Heart Health Insights</h1>
@@ -621,7 +621,7 @@
 
 <!-- //////////////////////////////// E-MAIL STARTS ////////////////////////////-->
 
-<section>
+<section id="contact">
     <div class="newsletter">
         <div class="news-icon"><i class="fa-regular fa-envelope"></i></div>
         <h2>Subscribe to Heart Health Updates</h2>
@@ -637,4 +637,254 @@
 </section>
 
 <!-- //////////////////////////////// E-MAIL ENDS ////////////////////////////-->
+
+<!-- //////////////////////////////// GET IN TOUCH STARTS ////////////////////////////-->
+
+<section>
+    <div class="contact">
+        <p class="contact-tag"><i class="fa-solid fa-location-dot"></i>Contact Us</p>
+        <h1>Get In Touch</h1>
+        <p class="contact-sub">We're here to answer your questions and help you on your heart health journey.</p>
+
+        <div class="contact-main">
+
+            <div class="contact-box">
+                <div class="contact-icon  icon-red"><i class="fa-solid fa-phone-volume"></i></div>
+                <h3>Emergency Contact</h3>
+                <p class="contact-phone">+1 (800) CARDIO</p>
+                <p class="contact-text">Available 24 hours, 7 days a week</p>
+            </div>
+
+            <div class="contact-box">
+                <div class="contact-icon  icon-blue"><i class="fa-solid fa-location-dot"></i></div>
+                <h3>Clinic Location</h3>
+                <p class="contact-text">123 Medical Center Drive<br>Suite 400, New York, NY 10001</p>
+                <a class="contact-link" href="">Get Directions &rarr;</a>
+            </div>
+
+            <div class="contact-box">
+                <div class="contact-icon  icon-green"><i class="fa-regular fa-clock"></i></div>
+                <h3>Working Hours</h3>
+                <p class="contact-text">Monday – Friday: <b>8:00 AM – 8:00 PM</b></p>
+                <p class="contact-text">Saturday: <b>9:00 AM – 5:00 PM</b></p>
+                <p class="contact-text">Sunday: <b class="reds">Emergency Only</b></p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- //////////////////////////////// GET IN TOUCH ENDS ////////////////////////////-->
+
+<!-- //////////////////////////////// EMERGENCY STARTS ////////////////////////////-->
+ 
+<section>
+    <div class="emergency">
+        <div class="emergency-inner">
+
+            <div class="emergency-left">
+                <div class="emergency-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                <div class="emergency-text">
+                    <h3>Cardiac Emergency? Call Us Now</h3>
+                    <p>Our emergency team responds within minutes, 24 hours a day.</p>
+                </div>
+            </div>
+
+            <div class="emergency-btns">
+                <a class="emergency-call" href="tel:+1800CARDIO"><i class="fa-solid fa-phone"></i>+1 (800) CARDIO</a>
+                <a class="emergency-mail" href="mailto:care@cardiocare.com"><i class="fa-regular fa-envelope"></i>Email Us</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- //////////////////////////////// EMERGENCY ENDS ////////////////////////////-->
+
+<!-- //////////////////////////////// FOOTER TOP STARTS ////////////////////////////-->
+
+<section>
+    <div class="footer">
+        <div class="footer-inner">
+
+            <!-- ---------- left: brand ---------- -->
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <div class="footer-logo-icon"><i class="fa-solid fa-heart"></i></div>
+                    <div class="footer-logo-text">
+                        <h3>CardioCare</h3>
+                        <span>HEART SPECIALISTS</span>
+                    </div>
+                </div>
+
+                <p class="footer-about">CardioCare is a premier cardiology clinic dedicated to delivering world-class heart care with compassion. Since 2003, we've been the most trusted cardiac practice in the region, combining advanced technology with a patient-first philosophy.</p>
+
+                <div class="footer-badges">
+                    <div class="footer-badge">
+                        <span class="badge-icon badge-red"><i class="fa-solid fa-award"></i></span>FACC Certified
+                    </div>
+                    <div class="footer-badge">
+                        <span class="badge-icon badge-blue"><i class="fa-solid fa-shield-halved"></i></span>HIPAA Compliant
+                    </div>
+                    <div class="footer-badge">
+                        <span class="badge-icon badge-green"><i class="fa-regular fa-star"></i></span>Top Rated 2024
+                    </div>
+                    <div class="footer-badge">
+                        <span class="badge-icon badge-yellow"><i class="fa-regular fa-heart"></i></span>AHA Member
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <span>Follow Us:</span>
+                    <a class="social-fb" href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a class="social-ig" href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a class="social-in" href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a class="social-yt" href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+
+            </div>
+
+            <!-- ---------- right: newsletter ---------- -->
+            <div class="footer-news">
+
+                <div class="news-head">
+                    <div class="news-icon"><i class="fa-regular fa-envelope"></i></div>
+                    <div class="news-title">
+                        <h3>Heart Health Newsletter</h3>
+                        <span>Join 12,000+ subscribers</span>
+                    </div>
+                </div>
+
+                <p class="news-p">Get weekly tips on heart health, cardiology news, treatment breakthroughs, and clinic updates delivered right to your inbox.</p>
+
+                <div class="news-form">
+                    <input class="news-input" type="email" placeholder="Enter your email address" required>
+                    <button class="news-btn"><i class="fa-regular fa-paper-plane"></i>Subscribe</button>
+                </div>
+
+                <p class="news-note"><i class="fa-solid fa-lock"></i> Your privacy is protected. Unsubscribe anytime. No spam.</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-line"></div>
+    </div>
+</section>
+
+<!-- //////////////////////////////// FOOTER TOP ENDS ////////////////////////////-->
+
+<!-- //////////////////////////////// FOOTER LINKS STARTS ////////////////////////////-->
+
+<section>
+    <div class="flinks">
+        <div class="flinks-inner">
+
+            <!-- ---------- column 1: medical services ---------- -->
+            <div class="fcol">
+                <h4 class="fcol-title"><span class="bar bar-red"></span>Medical Services</h4>
+                <ul class="fcol-list">
+                    <li><a href="#">Heart Consultation</a></li>
+                    <li><a href="#">ECG &amp; Diagnostics</a></li>
+                    <li><a href="#">Hypertension Care</a></li>
+                    <li><a href="#">Cardiac Rehab</a></li>
+                    <li><a href="#">Preventive Care</a></li>
+                    <li><a href="#">Emergency Care</a></li>
+                    <li><a href="#">Electrophysiology</a></li>
+                </ul>
+            </div>
+
+            <!-- ---------- column 2: patient resources ---------- -->
+            <div class="fcol">
+                <h4 class="fcol-title"><span class="bar bar-blue"></span>Patient Resources</h4>
+                <ul class="fcol-list">
+                    <li><a href="#">Book Appointment</a></li>
+                    <li><a href="#">Patient Portal</a></li>
+                    <li><a href="#">Telehealth</a></li>
+                    <li><a href="#">Patient FAQ</a></li>
+                    <li><a href="#">Insurance Info</a></li>
+                    <li><a href="#">Medical Records</a></li>
+                    <li><a href="#">Billing &amp; Payments</a></li>
+                </ul>
+            </div>
+
+            <!-- ---------- column 3: quick links ---------- -->
+            <div class="fcol">
+                <h4 class="fcol-title"><span class="bar bar-green"></span>Quick Links</h4>
+                <ul class="fcol-list">
+                    <li><a href="#">About Doctor</a></li>
+                    <li><a href="#">Departments</a></li>
+                    <li><a href="#">Health Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Research</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+
+            <!-- ---------- column 4: working hours ---------- -->
+            <div class="fcol fcol-hours">
+                <h4 class="fcol-title"><span class="bar bar-yellow"></span>Working Hours</h4>
+
+                <div class="hours-row"><span>Monday</span><b>8AM – 8PM</b></div>
+                <div class="hours-row"><span>Tuesday</span><b>8AM – 8PM</b></div>
+                <div class="hours-row"><span>Wednesday</span><b>8AM – 8PM</b></div>
+                <div class="hours-row"><span>Thursday</span><b>8AM – 8PM</b></div>
+                <div class="hours-row"><span>Friday</span><b>8AM – 6PM</b></div>
+                <div class="hours-row"><span>Saturday</span><b>9AM – 5PM</b></div>
+                <div class="hours-row"><span>Sunday</span><b class="hours-emergency">Emergency Only</b></div>
+
+                <div class="hours-open"><span class="open-dot"></span>Currently Open</div>
+            </div>
+
+            <!-- ---------- column 5: contact info ---------- -->
+            <div class="fcol fcol-contact">
+                <h4 class="fcol-title"><span class="bar bar-red"></span>Contact Info</h4>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-text">
+                        <h5>Our Location</h5>
+                        <p>123 Medical Center Dr, Suite 400, New York, NY 10001</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-text">
+                        <h5>Phone</h5>
+                        <p>+1 (800) CARDIO</p>
+                        <p>+1 (212) 555-0123</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+                    <div class="contact-text">
+                        <h5>Email</h5>
+                        <p>care@cardiocare.com</p>
+                        <p>appointments@cardiocare.com</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- //////////////////////////////// FOOTER LINKS ENDS ////////////////////////////-->
+
+<!-- //////////////////////////////// FOOTER BOTTOM STARTS ////////////////////////////-->
+
+<section>
+    <div class="fbottom">
+        <div class="fbottom-inner">
+            <p>Created by <a href="#">Dua_Nasir</a> | all rights reserved.</p>
+        </div>
+    </div>
+</section>
+
+<!-- //////////////////////////////// FOOTER BOTTOM ENDS ////////////////////////////-->
+ 
 </body>
